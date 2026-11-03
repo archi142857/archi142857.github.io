@@ -1,0 +1,19 @@
+# 푸시할 때마다 .well-known/assetlinks.json 이 apps/*/assetlinks.json 을 합친 것과 같은지 본다(scripts/build.py --check).
+# 조각만 고치고 다시 만들지 않았거나 지문 꼴이 틀리면 빨간불이 뜬다. 고치는 것은 없다(읽기만).
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  assetlinks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: assetlinks.json
+        run: python3 scripts/build.py --check
