@@ -1,0 +1,29 @@
+[
+  {
+    "appIDs": [
+      "77K5Y9QD33.com.ttwizard.app"
+    ],
+    "components": [
+      {
+        "/": "/tt-wizard/",
+        "#": "t=*",
+        "comment": "공유한 시간표"
+      },
+      {
+        "/": "/tt-wizard/t/",
+        "#": "t=*",
+        "comment": "공유한 시간표(링크 미리보기 페이지)"
+      },
+      {
+        "/": "/tt-wizard/",
+        "#": "friend=*",
+        "comment": "친구 초대(예전 링크)"
+      },
+      {
+        "/": "/tt-wizard/f/",
+        "#": "friend=*",
+        "comment": "친구 초대(링크 미리보기 페이지)"
+      }
+    ]
+  }
+]
